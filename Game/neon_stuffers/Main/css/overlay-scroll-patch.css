@@ -1,0 +1,33 @@
+
+/* === Overlay scroll-safe & sticky actions === */
+#victory, #defeat, #badending {
+  overflow: auto;
+  padding: 16px;
+}
+
+#victory .victory-card,
+#defeat .defeat-card,
+#badending .badending-card {
+  max-height: 90vh;
+  overflow: auto;
+  overflow-wrap: anywhere;
+  -webkit-overflow-scrolling: touch;
+  display: flex;
+  flex-direction: column;
+}
+
+#victory .victory-card .blurb,
+#defeat .defeat-card .blurb,
+#badending .badending-card .story {
+  flex: 1 1 auto;
+  overflow: auto;
+}
+
+#victory .victory-card .actions,
+#defeat .defeat-card .actions,
+#badending .badending-card .actions {
+  position: sticky;
+  bottom: 0;
+  padding-top: 8px;
+  background: inherit;
+}

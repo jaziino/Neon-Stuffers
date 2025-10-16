@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>NEON STUFFERS</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    :root { --pink:#ff66cc; --ink:#0b0b0e; --panel:#121219; --white:#f4f4f7; }
+    html,body { height:100%; }
+    body.menu-mode { background:#000; color:var(--white); display:flex; align-items:center; justify-content:center; }
+    .menu-wrap { text-align:center; max-width:720px; padding:32px; }
+    .menu-title { font-size:3rem; letter-spacing:.08em; margin:0 0 10px 0; color:var(--pink); text-shadow:0 0 10px rgba(255,102,204,.6); }
+    .menu-sub { opacity:.8; margin-bottom:24px; }
+    .menu-panel { background:var(--panel); border:1px solid #272739; border-radius:14px; padding:18px; box-shadow:0 8px 20px rgba(0,0,0,.45); }
+    .menu { display:flex; flex-direction:column; gap:10px; }
+    .menu button { font-size:1.05rem; padding:10px 16px; border-radius:10px; border:1px solid #38384d; background:#1a1a26; color:#f6f6f8; cursor:pointer; }
+    .menu button:hover { background:#232332; }
+    .menu button.primary { border-color:var(--pink); box-shadow:0 0 10px rgba(255,102,204,.25) inset; }
+    .menu button.primary:hover { background:rgba(255,102,204,.12); }
+    .menu button[disabled] { opacity:.55; cursor:default; }
+    .back { margin-top:14px; opacity:.8; }
+    .hint { font-size:.9rem; opacity:.7; margin-top:10px; }
+  </style>
+</head>
+<body class="menu-mode">
+  <div id="game"></div>
+  <script type="module" src="js/scenes/mainmenu.js"></script>
+</body>
+</html>
